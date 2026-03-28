@@ -1,0 +1,38 @@
+{
+  "name": "product-worker",
+  "version": "1.0.0",
+  "description": "RabbitMQ Consumer - Background Worker for E-commerce Product Tasks",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "NODE_ENV=production node src/index.js",
+    "dev": "NODE_ENV=development nodemon src/index.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/ --fix",
+    "lint:check": "eslint src/"
+  },
+  "keywords": [
+    "rabbitmq",
+    "consumer",
+    "message-queue",
+    "worker",
+    "background-job"
+  ],
+  "author": "Development Team",
+  "license": "MIT",
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "dotenv": "^16.0.3",
+    "winston": "^3.8.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.41.0"
+  }
+}
